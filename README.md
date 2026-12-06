@@ -730,3 +730,7 @@ int main() {
 *Mirasımız bağımsızlık, pusulamız ilim ve fendir.*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
