@@ -16,6 +16,10 @@
 ```
 
 # KÖK 1976 (`kok-1976`)
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### *Bir Milletin Kendi Küllerinden Doğurduğu Mühendislik Doktrini, Taktik Muhabere Mimarisi ve Mehmet Hâcim Kamoy Külliyatı*
 
 [![Standard](https://img.shields.io/badge/C%2B%2B-17%20Freestanding-blue.svg?style=for-the-badge&logo=c%2B%2B)](core/include/kok)
