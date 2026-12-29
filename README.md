@@ -746,3 +746,10 @@ int main() {
 <!-- /ARAT-DYNAMICS-BRAND -->
 
 ```
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
